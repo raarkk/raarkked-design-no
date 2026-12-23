@@ -1,0 +1,8 @@
+{
+  "name": "Rovelyn & Kent - Wedding Survey",
+  "description": "A Survey for invited Personnel",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
